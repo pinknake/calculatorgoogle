@@ -1,0 +1,5 @@
+{
+  "name": "Advanced Scientific Calculator",
+  "description": "A high-speed, modern scientific calculator featuring advanced math functions, history tracking, memory operations, and a responsive WhatsApp/Google-style UI with dark mode support.",
+  "requestFramePermissions": []
+}
